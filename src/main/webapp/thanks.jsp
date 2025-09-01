@@ -7,7 +7,7 @@
 </head>
 
 <body>
-    <h1>Thanks for joining our email list</h1>
+    <h1>Thanks for doing our survey</h1>
 
     <p>Here is the information that you entered:</p>
 
@@ -17,9 +17,15 @@
     <span>${user.firstName}</span><br>
     <label>Last Name:</label>
     <span>${user.lastName}</span><br>
-<p>To enter another email address, click on the Back 
-    button in your browser or the Return button shown 
-    below.</p>
+    <label>Date of birth:</label>
+    <span>${user.dob}</span><br>
+    <label>You heard us by:</label>
+    <span>${user.choice}</span><br>
+    <label>You want to announce to you:</label>
+    <span>${user.announce}</span><br>
+    <label>Contact with you by:</label>
+    <span>${user.contact}</span><br>
+<p>Thanks for complete the form, please return by pressing this return button.</p>
 
     <form action="" method="get">
         <input type="hidden" name="action" value="join">

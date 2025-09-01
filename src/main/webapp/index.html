@@ -6,9 +6,10 @@
     <link rel="stylesheet" href="css/main.css" type="text/css"/>
 </head>
 <body>
-    <h1>Join our email list</h1>
-    <p>To join our email list, enter your name and
-       email address below.</p>
+    <img src="images/murach.jpg" alt="Logo Website" width="150">
+    <h1>SURVEY</h1>
+    <p>Help us to complete our survey</p>
+    <h2>Your information.</h2>
     <form action="emailList" method="post">
         <input type="hidden" name="action" value="add">
 
@@ -20,9 +21,41 @@
 
         <label>Last Name:</label>
         <input type="text" name="lastName" required><br>
+        
+        <label>Date of birth:</label>
+        <input type="text" 
+            id="dob" 
+            name="dob" 
+            placeholder="2025-08-28"
+            pattern="\d{4}-\d{2}-\d{2}"
+            title="Định dạng đúng: yyyy-mm-dd"><br>
+    
+        <h2>How did you hear about us?</h2>
+            
+              <label><input type="radio" id="option1" name="choice" value="Search Engine">Search Engine</label>
 
-        <label>&nbsp;</label>
-        <input type="submit" value="Join Now" id="submit">
-    </form>
+              <label><input type="radio" id="option2" name="choice" value="Word of mouth">Word of mouth</label>
+
+              <label><input type="radio" id="option3" name="choice" value="Social Media">Social Media</label>
+
+              <label><input type="radio" id="option4" name="choice" value="Other">Other</label>
+
+            <br>
+            <h2>Would you like to receive announcements about new CDs and special offers?</h2>
+            <label><input type="checkbox" name="option1" value="Yes, I would"> Yes, I would </label><br>
+            <label><input type="checkbox" name="option1" value="Yes, please"> Yes, please </label><br>
+            
+            <span>Please contact me by: </span> 
+            <select name="contact">
+                <option value="Email Or Postal mail">Email Or Postal mail</option>
+                <option value="Email Only">Email Only</option>
+                <option value="Postal mail Only">Postal mail Only</option>
+            </select><br>
+            <br>
+
+
+            <label>&nbsp;</label>
+            <input type="submit" value="Join Now" id="submit">
+        </form>
 </body>
 </html>
